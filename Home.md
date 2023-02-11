@@ -28,9 +28,17 @@ Bremsstrahlung radiation can be emitted by any charged particle, but it is most 
 
 Bremsstrahlung radiation is important in many areas of physics, including astrophysics, particle physics, and medical physics. It is also used in practical applications such as radiation therapy for cancer treatment.
 
+## Bremsstrahlung radiation 
+ It is generated when high-speed electrons pass through matter and interact with the electric field of the positively charged atomic nuclei. The interaction causes the electrons to lose energy and emit electromagnetic radiation in the form of x-rays. The term "bremsstrahlung" comes from the German word "bremsen," meaning "to brake," and "Strahlung," meaning "radiation."
 
+The intensity of the bremsstrahlung radiation depends on several factors, including the atomic number of the target, the number of unit charges of the bombarding particle, and the mass of the bombarding particle. Higher atomic numbers result in stronger electric fields, which lead to greater energy losses by the electrons and, therefore, a higher intensity of bremsstrahlung radiation.
+
+In addition to bremsstrahlung radiation, another type of x-ray radiation is called characteristic radiation. This occurs when an inner shell electron is ejected from an atom, leaving a vacancy that is filled by an electron from an outer shell. When this occurs, energy is released in the form of a characteristic x-ray, which has a specific energy level that is determined by the energy difference between the shells.
+
+Bremsstrahlung radiation is commonly used in medical imaging, such as in x-ray machines, as well as in industrial applications, such as the testing of materials for defects and other quality control purposes. It is also used in scientific research to study the behavior of charged particles in matter.
 
 ## Ref
 - https://en.wikipedia.org/wiki/Lorentz_force
+- https://en.wikipedia.org/wiki/Bremsstrahlung
 
 
