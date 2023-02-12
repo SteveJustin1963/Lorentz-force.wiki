@@ -1,4 +1,8 @@
 # Lorentz-force
+
+Is Lorentz force same as magnetic force?
+Lorentz force is defined as the combination of the magnetic and electric force on a point charge due to electromagnetic fields. It is used in electromagnetism and is also known as electromagnetic force.
+
 is a force that is experienced by a charged particle when it is moving through an electromagnetic field. It is the combination of the electric force and the magnetic force on the particle, and is given by the equation:
 ```
 F = q(E + v x B)
