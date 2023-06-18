@@ -61,6 +61,9 @@ Bremsstrahlung radiation plays a crucial role in various scientific domains, suc
 In contrast, characteristic radiation is emitted when an inner-shell electron is ejected from an atom, leaving a vacancy. An electron from an outer shell fills this vacancy, releasing energy in the form of a characteristic X-ray with a specific energy level.
 
 ## Bubble chamber 
+![image](https://github.com/SteveJustin1963/Lorentz-force/assets/58069246/8fc1c66f-5eee-404f-9ce2-075f8a0d3ccc)
+
+
 is a type of particle detector used in high-energy physics experiments to observe and track the trajectories of charged particles. It utilizes the Lorentz force to produce a visual record of these trajectories in the form of a graph or photograph.
 
 The basic principle behind a bubble chamber is to create a superheated liquid that is on the verge of boiling. When a charged particle passes through the liquid, it ionizes the atoms or molecules along its path, creating a trail of charged particles. This ionization process disturbs the local environment and reduces the liquid's superheat, causing it to boil along the particle's path.
