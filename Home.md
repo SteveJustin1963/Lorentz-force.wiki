@@ -88,6 +88,7 @@ In summary, a bubble chamber utilizes the Lorentz force in the presence of a mag
 - https://en.wikipedia.org/wiki/Bubble_chamber
 - https://en.wikipedia.org/wiki/Wire_chamber
 - https://en.wikipedia.org/wiki/Spark_chamber
+- https://en.wikipedia.org/wiki/Hodoscope
 - https://en.wikipedia.org/wiki/Semiconductor_detector
 
 
