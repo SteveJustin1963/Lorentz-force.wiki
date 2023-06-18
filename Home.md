@@ -85,5 +85,6 @@ In summary, a bubble chamber utilizes the Lorentz force in the presence of a mag
 ## Ref
 - https://en.wikipedia.org/wiki/Lorentz_force
 - https://en.wikipedia.org/wiki/Bremsstrahlung
+- https://en.wikipedia.org/wiki/Bubble_chamber
 
 
